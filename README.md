@@ -53,7 +53,7 @@ While building MyNotes, I practiced:
 
 ## Live Demo
 
-https://oeprecious.github.io/my-notes-app/
+https://oeprxc.github.io/my-notes-app/
 
 ## Author
 
